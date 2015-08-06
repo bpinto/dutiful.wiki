@@ -9,7 +9,7 @@ This will install the `dutiful` application on your computer.
 ## Configure dutiful
 
 ```
-$ dutiful --init
+$ dutiful init
   create ~/.dutiful/config.toml
 ```
 
