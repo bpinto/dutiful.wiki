@@ -17,11 +17,37 @@ $ dutiful --init
 
 ```
 [storage]
-name = 'Syncthing'
-path = '~/syncthing'
+name = 'Storage name'
+path = '~/custom-folder'
 ```
 
-- `storage.name`: The storage name is going to be printed when running the dutiful commands. [optional]
+- `storage.name`: The storage name is going to be printed when running the dutiful commands.
 - `storage.path`: The folder where your preference files are synced to.
 
-If the storage name is either `iCloud` or `Dropbox`, the storage path will default to `~/Dropbox` and `~/Library/Mobile Documents` respectively.
+### Storages
+
+#### iCloud
+
+```
+[storage]
+name = 'iCloud'
+```
+
+Path defaults to '~/Library/Mobile Documents'.
+
+#### Dropbox
+
+```
+[storage]
+name = 'Dropbox'
+```
+
+Path defaults to '~/Dropbox'.
+
+#### Custom Folder
+
+```
+[storage]
+name = 'Custom'
+path = '~/custom-folder'
+```
